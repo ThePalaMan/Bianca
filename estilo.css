@@ -1,0 +1,8 @@
+body{
+    background-color: pink;
+}
+.texto1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
